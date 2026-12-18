@@ -126,7 +126,7 @@ St. Mary's College (Autonomous), Thoothukudi
 <a href="https://linkedin.com/in/jerista-j-019344396">
 <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
-</p>---
+</p>
 
 <div align="center">💜 Thanks for Visiting My Profile!
 
