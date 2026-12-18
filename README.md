@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Jerista! 👋
 
-<!--
-**jerista0912-hub/jerista0912-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 M.Sc. Computer Science Student | Aspiring Python Backend Developer
 
-Here are some ideas to get you started:
+I'm passionate about building web applications and learning backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technical Skills
+- Python
+- Django
+- Django REST Framework
+- REST APIs
+- MySQL
+- HTML, CSS, Bootstrap
+- Git & GitHub
+
+## 🚀 Projects
+Coming soon...
+
+## 📫 Connect with Me
+- LinkedIn: https://linkedin.com/in/jerista-j-019344396
+- GitHub: https://github.com/jerista0912-hub
